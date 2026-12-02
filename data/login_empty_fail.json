@@ -1,0 +1,12 @@
+[
+  {
+    "username": "",
+    "password": "admin123",
+    "expect": "Required"
+  },
+  {
+    "username": "Admin",
+    "password": "",
+    "expect": "Required"
+  }
+]

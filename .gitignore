@@ -1,0 +1,24 @@
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# PyCharm
+.idea/
+
+# 测试运行产生的报告
+.pytest_cache/
+allure-results/
+allure-report/
+
+# 运行日志
+log/*.log
+log/*.log.*
+
+# 测试截图（运行过程中产生的截图）
+img/*.png
+img/*.jpg
+img/*.jpeg
+
+# 环境配置
+.env
